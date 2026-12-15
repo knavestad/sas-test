@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_helloworld",
+  "source_file": "helloWorld.sas",
+  "source_blob_sha": "2bf8bd7b0886a0e89a363a5e88588c05f6c33431",
+  "source_commit": "56438c7638061f5dd070827d44b16004ee82a424",
+  "notes": "helloWorld.sas copied byte-identical; two %put statements, no data needed; autoexec only caps obs"
+}

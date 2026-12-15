@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-15T05:00:00Z",
+  "_captured_run_id": "r_2981e95906d9435aa778dc9e0fc294ed",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "\"HelloWorld!\"",
+    "\"Time to commit\""
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
